@@ -1,0 +1,5 @@
+haello git
+learning git
+new feature
+stashing the file
+stashing 
